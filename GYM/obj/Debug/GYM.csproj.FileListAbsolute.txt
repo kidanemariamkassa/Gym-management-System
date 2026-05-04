@@ -1,0 +1,130 @@
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\bin\Debug\GYM.exe.config
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\bin\Debug\GYM.exe
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\bin\Debug\GYM.pdb
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.Login.resources
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.MainForm.resources
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.Properties.Resources.resources
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.exe
+c:\users\hp\documents\visual studio 2015\Projects\GYM\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\GYM\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - ORG\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - ORG\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM - ORG\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Desktop\GYM - ORG\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3)\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Desktop\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\bin\Debug\GYM.exe.config
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.exe
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.pdb
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\bin\Debug\GYM.exe
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\bin\Debug\GYM.pdb
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.Login.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\EYOSYAS\OneDrive\Desktop\GYM - pre3 - Copy (3) - Copy\GYM - pre3 - Copy (3) - Copy\GYM\obj\Debug\GYM.SubscriptionForm.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Downloads\Telegram Desktop\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Downloads\Telegram Desktop\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.SubscriptionForm.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Downloads\Telegram Desktop\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\hp\Desktop\Gym final\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\Gym final\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Desktop\Gym final\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.SubscriptionForm.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Desktop\Gym final\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.SubscriptionForm.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Desktop\Gym final - Copy (2)\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\bin\Debug\GYM.exe.config
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.exe
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.pdb
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\bin\Debug\GYM.exe
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\bin\Debug\GYM.pdb
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.csprojResolveAssemblyReference.cache
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.AddMember.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.Login.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.MainForm.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.Payment.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.Properties.Resources.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.SubscriptionForm.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.UpdateDelete.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.ViewMembers.resources
+C:\Users\hp\Desktop\Gym final - Copy (2) - Copy\GYM\obj\Debug\GYM.csproj.GenerateResource.Cache
